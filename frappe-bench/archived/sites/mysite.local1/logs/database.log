@@ -1,0 +1,6 @@
+2025-11-30 09:31:13,504 WARNING database DDL Query made to DB:
+DROP DATABASE IF EXISTS `_1a5cc398dc7769fb`
+2025-11-30 09:31:13,506 WARNING database DDL Query made to DB:
+DROP USER IF EXISTS '_1a5cc398dc7769fb'@'%'
+2025-11-30 09:31:13,511 WARNING database DDL Query made to DB:
+DROP USER IF EXISTS '_1a5cc398dc7769fb'@'localhost'
